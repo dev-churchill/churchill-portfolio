@@ -3,71 +3,134 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Churchill Opiyo | Portfolio</title>
-<link rel="stylesheet" href="styles/style.css">
+<title>Churchill | Web Developer in Kisumu, Kenya</title>
+<meta name="description" content="Churchill builds websites and web apps for Kenyan businesses. Creator of KejaFinder.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b1220;color:#e5e7eb;line-height:1.6}
+a{text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;position:sticky;top:0;background:#0b1220f2;z-index:10}
+.logo{font-size:22px;font-weight:bold;color:#fff}
+.logo span{color:#22c55e}
+nav a{color:#e5e7eb;margin-left:18px;font-size:15px}
+.hero{padding:50px 6%;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center}
+.hero-text{max-width:540px}
+.badge{display:inline-block;background:#14532d;color:#86efac;padding:6px 14px;border-radius:20px;font-size:13px;margin-bottom:16px}
+h1{font-size:44px;line-height:1.15;color:#fff}
+h1 span{color:#22c55e}
+.hero p{margin:18px 0;color:#cbd5e1;font-size:17px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:bold;margin:6px 8px 6px 0}
+.btn-green{background:#22c55e;color:#052e16}
+.btn-outline{border:1px solid #475569;color:#fff}
+.hero img{width:300px;max-width:85vw;border-radius:20px;border:3px solid #22c55e}
+section{padding:55px 6%}
+h2{font-size:32px;color:#fff;margin-bottom:8px}
+.sub{color:#94a3b8;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:#111c30;border:1px solid #1e293b;border-radius:16px;overflow:hidden}
+.card-top{height:150px;display:flex;align-items:center;justify-content:center;font-size:64px}
+.card-body{padding:20px}
+.card h3{color:#fff;font-size:21px;margin-bottom:8px}
+.card p{color:#cbd5e1;font-size:15px;margin-bottom:14px}
+.tag{display:inline-block;background:#1e293b;color:#93c5fd;padding:4px 10px;border-radius:14px;font-size:12px;margin:0 5px 12px 0}
+.live{color:#22c55e;font-weight:bold}
+.skills span{display:inline-block;background:#111c30;border:1px solid #1e293b;padding:10px 18px;border-radius:10px;margin:0 8px 12px 0;color:#fff}
+.contact{text-align:center;background:#111c30;border-radius:20px;padding:40px 20px}
+footer{text-align:center;padding:28px;color:#64748b;font-size:14px}
+</style>
 </head>
 <body>
 
-<header>
-  <h2>Churchill Opiyo</h2>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+<nav>
+<div class="logo">dev<span>-</span>churchill</div>
+<div>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
 
-<section class="hero">
-  <h1>Hi, I'm Churchill Opiyo 👋</h1>
-  <p>IT Support Technician | Frontend Developer | Kotlin Android Developer</p>
-  <a href="#projects" class="btn">View My Projects</a>
-</section>
+<div class="hero">
+<div class="hero-text">
+<div class="badge">Available for projects</div>
+<h1>Hi, I'm Churchill.<br>I build websites that <span>bring customers.</span></h1>
+<p>Web developer based in Kisumu, Kenya. I build fast, mobile friendly websites and web apps for businesses, with WhatsApp ordering and contact built in.</p>
+<a class="btn btn-green" href="https://wa.me/254711367728?text=Hi%20Churchill,%20I%20need%20a%20website" target="_blank">Chat on WhatsApp</a>
+<a class="btn btn-outline" href="#projects">See My Work</a>
+</div>
+<img src="IMG_4972.jpg" alt="Churchill, web developer in Kisumu">
+</div>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>ICT professional from Kisumu, Kenya. Diploma in ICT from Mawego National Polytechnic. I build frontend websites and Android apps, and I support users and systems.</p>
-  <p><strong>Experience:</strong> ICT Attachee at KeNHA and KIRDI.</p>
+<section id="projects">
+<h2>My Projects</h2>
+<p class="sub">Real projects, live on the internet. Tap to open them.</p>
+<div class="grid">
+
+<div class="card">
+<div class="card-top" style="background:linear-gradient(135deg,#14532d,#22c55e)">🏠</div>
+<div class="card-body">
+<h3>KejaFinder</h3>
+<p>House hunting platform for Kenya. Tenants browse rental houses and chat landlords directly on WhatsApp. Landlords post their own houses.</p>
+<span class="tag">JavaScript</span><span class="tag">Firebase</span><span class="tag">Netlify</span><br>
+<a class="live" href="https://kejafinder-kenya.netlify.app" target="_blank">View Live Site →</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-top" style="background:linear-gradient(135deg,#831843,#ec4899)">❤️</div>
+<div class="card-body">
+<h3>Tupo</h3>
+<p>Kenyan social discovery platform. Browse profiles by intention and location, with paid chat unlock.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br>
+<a class="live" href="https://dev-churchill.github.io/tupo-website/" target="_blank">View Live Site →</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-top" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6)">💈</div>
+<div class="card-body">
+<h3>FreshCuts Barbershop</h3>
+<p>Barbershop business website with services, prices and easy booking through WhatsApp.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br>
+<a class="live" href="https://dev-churchill.github.io/freshcuts-barbershop/" target="_blank">View Live Site →</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-top" style="background:linear-gradient(135deg,#713f12,#f59e0b)">🖥️</div>
+<div class="card-body">
+<h3>Newton Cyber Cafe</h3>
+<p>Cyber cafe business website showing services like printing, scanning and online applications.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br>
+<a class="live" href="https://dev-churchill.github.io/newton-cyber-cafe/" target="_blank">View Live Site →</a>
+</div>
+</div>
+
+</div>
 </section>
 
 <section id="skills">
-  <h2>My Skills</h2>
-  <div class="cards">
-    <div class="card">IT Support & Helpdesk</div>
-    <div class="card">Computer Repair</div>
-    <div class="card">Networking & IP Configuration</div>
-    <div class="card">HTML, CSS, JavaScript</div>
-    <div class="card">Kotlin </div>
-    <div class="card">System Maintenance</div>
-  </div>
-</section>
-
-<section id="projects">
-  <h2>My Projects</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Beba Blocks</h3>
-      <p>A matatu-themed block puzzle game built for Android.</p>
-    </div>
-    <div class="card">
-      <h3>Portfolio Website</h3>
-      <p>This website, built with HTML, CSS and JavaScript.</p>
-    </div>
-  </div>
+<h2>Skills</h2>
+<p class="sub">Tools I use to build and launch websites.</p>
+<div class="skills">
+<span>HTML</span><span>CSS</span><span>JavaScript</span>
+<span>Firebase</span><span>GitHub</span><span>Netlify</span>
+<span>Responsive Design</span><span>WhatsApp Integration</span>
+</div>
 </section>
 
 <section id="contact">
-  <h2>Contact Me</h2>
-  <p>Email: <a href="mailto:onyangchurchill@gmail.com">onyangchurchill@gmail.com</a></p>
-  <p>Phone: <a href="tel:+254711367728">0711 367 728</a></p>
-  <p>GitHub: github.com/dev-churchill</p>
-  <p>Location: Kisumu, Kenya</p>
+<div class="contact">
+<h2>Need a website for your business?</h2>
+<p class="sub">Barbershop, salon, shop, school, church, or your own idea. Let's talk.</p>
+<a class="btn btn-green" href="https://wa.me/254711367728?text=Hi%20Churchill,%20I%20need%20a%20website" target="_blank">WhatsApp: 0711 367 728</a>
+<a class="btn btn-outline" href="mailto:Onyangchurchill@gmail.com">Email Me</a>
+<a class="btn btn-outline" href="https://github.com/dev-churchill" target="_blank">GitHub</a>
+<p style="margin-top:16px;color:#94a3b8">Kisumu, Kenya</p>
+</div>
 </section>
 
-<footer>
-  <p>© <span id="year"></span> Churchill Opiyo</p>
-</footer>
+<footer>© 2026 Churchill · Built with HTML, CSS and JavaScript</footer>
 
-<script src="scripts/script.js"></script>
 </body>
 </html>
