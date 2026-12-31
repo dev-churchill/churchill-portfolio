@@ -7,13 +7,15 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{line-height:1.6;color:#eee;background:#121212}
-header{background:#000;color:#fff;padding:15px 20px;position:sticky;top:0;display:flex;justify-content:space-between;align-items:center}
+header{background:#000;color:#fff;padding:15px 20px;position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;z-index:900}
 .logo{font-size:22px;font-weight:bold}
 .hamburger{background:none;border:none;color:#fff;font-size:30px;cursor:pointer}
-.menu-page{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:#000;z-index:1000;text-align:center;padding-top:80px}
-.menu-page.show{display:block}
-.menu-page a{display:block;color:#fff;text-decoration:none;font-size:28px;margin:25px 0}
+.slide-menu{position:fixed;top:0;right:-280px;width:260px;height:100%;background:#000;z-index:1000;padding:70px 30px;transition:0.4s}
+.slide-menu.show{right:0}
+.slide-menu a{display:block;color:#fff;text-decoration:none;font-size:24px;margin:22px 0}
 .close{background:none;border:none;color:#fff;font-size:35px;position:absolute;top:15px;right:20px;cursor:pointer}
+.overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:999}
+.overlay.show{display:block}
 section{padding:50px 20px;max-width:1000px;margin:auto}
 .hero{text-align:center}
 .hero img{width:220px;height:220px;object-fit:cover;border-radius:50%;border:3px solid #007bff}
@@ -22,6 +24,8 @@ section{padding:50px 20px;max-width:1000px;margin:auto}
 .card{background:#1e1e1e;border:1px solid #333;border-radius:10px;padding:25px}
 .price{font-size:24px;font-weight:bold;color:#4da3ff;margin:10px 0}
 .card ul{margin-left:18px}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.skill{background:#1e1e1e;border:1px solid #007bff;color:#fff;padding:10px 16px;border-radius:20px}
 footer{background:#000;color:#fff;text-align:center;padding:20px}
 </style>
 </head>
@@ -32,10 +36,14 @@ footer{background:#000;color:#fff;text-align:center;padding:20px}
 <button class="hamburger" onclick="openMenu()">☰</button>
 </header>
 
-<div class="menu-page" id="menuPage">
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<div class="slide-menu" id="slideMenu">
 <button class="close" onclick="closeMenu()">×</button>
 <a href="#home" onclick="closeMenu()">Home</a>
 <a href="#services" onclick="closeMenu()">Services</a>
+<a href="#projects" onclick="closeMenu()">Projects</a>
+<a href="#skills" onclick="closeMenu()">Skills</a>
 <a href="#pricing" onclick="closeMenu()">Pricing</a>
 <a href="#contact" onclick="closeMenu()">Contact</a>
 </div>
@@ -45,7 +53,7 @@ footer{background:#000;color:#fff;text-align:center;padding:20px}
 <h1>Churchill Opiyo</h1>
 <p>Web Developer and ICT Support Specialist in Kisumu, Kenya.</p>
 <p>I build fast, affordable websites for businesses, schools, churches, and organizations.</p>
-<a class="btn" href="#pricing">See Pricing</a>
+<a class="btn" href="#projects">View Projects</a>
 <a class="btn" href="https://wa.me/254711367728" target="_blank">Chat on WhatsApp</a>
 </section>
 
@@ -55,6 +63,61 @@ footer{background:#000;color:#fff;text-align:center;padding:20px}
 <div class="card"><h3>Web Development</h3><p>Business websites, portfolios, and online shops.</p></div>
 <div class="card"><h3>ICT Support</h3><p>Computer repair, networking, software installation, and maintenance.</p></div>
 <div class="card"><h3>Website Maintenance</h3><p>Updates, backups, security, and content changes.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+<div class="cards">
+
+<div class="card">
+<h3>KejaFinder Kenya</h3>
+<p>House hunting website for finding rental houses in Kenya.</p>
+<a class="btn" href="https://kejafinder-kenya.netlify.app" target="_blank">View Project</a>
+</div>
+
+<div class="card">
+<h3>FreshCuts Barbershop</h3>
+<p>Barbershop website with services, prices, and booking contact.</p>
+<a class="btn" href="https://dev-churchill.github.io/freshcuts-barbershop/" target="_blank">View Project</a>
+</div>
+
+<div class="card">
+<h3>Newton Cyber Cafe</h3>
+<p>Cyber cafe website showing services and contact information.</p>
+<a class="btn" href="https://dev-churchill.github.io/newton-cyber-cafe/" target="_blank">View Project</a>
+</div>
+
+<div class="card">
+<h3>Tupo Website</h3>
+<p>Business website built and deployed on GitHub Pages.</p>
+<a class="btn" href="https://dev-churchill.github.io/tupo-website/" target="_blank">View Project</a>
+</div>
+
+<div class="card">
+<h3>Arise and Shine School Portal</h3>
+<p>School portal website with slide menu navigation.</p>
+<a class="btn" href="https://dev-churchill.github.io/arise-shine-school/?v=3" target="_blank">View Project</a>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Responsive Design</span>
+<span class="skill">GitHub</span>
+<span class="skill">GitHub Pages</span>
+<span class="skill">Netlify</span>
+<span class="skill">ICT Support</span>
+<span class="skill">Computer Repair</span>
+<span class="skill">Networking</span>
+<span class="skill">Software Installation</span>
+<span class="skill">Printer Setup</span>
 </div>
 </section>
 
@@ -98,8 +161,14 @@ footer{background:#000;color:#fff;text-align:center;padding:20px}
 <footer><p>© 2026 Churchill Opiyo. All rights reserved.</p></footer>
 
 <script>
-function openMenu(){document.getElementById("menuPage").classList.add("show");}
-function closeMenu(){document.getElementById("menuPage").classList.remove("show");}
+function openMenu(){
+document.getElementById("slideMenu").classList.add("show");
+document.getElementById("overlay").classList.add("show");
+}
+function closeMenu(){
+document.getElementById("slideMenu").classList.remove("show");
+document.getElementById("overlay").classList.remove("show");
+}
 </script>
 
 </body>
